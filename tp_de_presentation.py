@@ -6,13 +6,14 @@ def subtract(x, y):
 
 def multiply(x, y):
     return x * y
-
+#hello i made this comment for the sake of the commit so git would not complain about an empty file hhhhhhhhh hania hania 
 def divide(x, y):
     if y == 0:
         return "Error! Division by zero."
     return x / y
 
 # Define available operations
+print("ayayay:")
 print("Select operation:")
 print("1. Add")
 print("2. Subtract")
